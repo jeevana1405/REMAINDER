@@ -1,0 +1,121 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f7fa;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #00796b;
+}
+
+.task-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.task-input input, .task-input button {
+  padding: 10px;
+  font-size: 16px;
+}
+
+.task-input input[type="text"] {
+  flex: 2;
+}
+
+.task-input input[type="datetime-local"] {
+  flex: 1.2;
+}
+
+.task-input button {
+  background: #009688;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.task-input button:hover {
+  background: #00796b;
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filters button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background: #e0e0e0;
+  font-weight: bold;
+}
+
+.filters button.active {
+  background: #009688;
+  color: white;
+}
+
+/* Task List */
+#taskList {
+  list-style: none;
+  padding: 0;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #f9f9f9;
+}
+
+.task.completed .title {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.task .details {
+  flex: 1;
+  margin-left: 10px;
+}
+
+.task small {
+  display: block;
+  font-size: 12px;
+  color: #555;
+}
+
+.task button {
+  margin-left: 5px;
+  padding: 6px 10px;
+  font-size: 14px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.complete-btn { background: #4caf50; color: white; }
+.edit-btn { background: #2196f3; color: white; }
+.delete-btn { background: #f44336; color: white; }
+
+.complete-btn:hover { background: #388e3c; }
+.edit-btn:hover { background: #1976d2; }
+.delete-btn:hover { background: #d32f2f; }

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <h1>📌 task To-Do</h1>
+    
+    <div class="task-input">
+      <input type="text" id="taskTitle" placeholder="Enter a task...">
+      <input type="datetime-local" id="taskDate">
+      <button onclick="addTask()">Add Task</button>
+    </div>
+
+    <!-- Filter Buttons -->
+    <div class="filters">
+      <button onclick="setFilter('all')" id="filter-all" class="active">All</button>
+      <button onclick="setFilter('pending')" id="filter-pending">Pending</button>
+      <button onclick="setFilter('completed')" id="filter-completed">Completed</button>
+    </div>
+
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
